@@ -583,7 +583,7 @@ services:
 
   chatwoot_sidekiq_medium:
     image: sendingtk/mega:v5.5.5 ## Versão do Mega
-    command: bundle exec sidekiq -q medium -q mailers -q action_mailbox_routing -q scheduled_messages -c 10
+    command: bundle exec sidekiq -q medium -q mailers -q action_mailbox_routing -q scheduled_messages -q attachment_security -c 10
 
     volumes:
       - chatwoot_storage:/app/storage ## Arquivos de conversa

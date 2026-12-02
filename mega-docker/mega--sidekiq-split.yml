@@ -323,7 +323,7 @@ services:
   ##############################################################
   mega_sidekiq_medium:
     image: sendingtk/mega:v5.5.5
-    command: bundle exec sidekiq -q medium -q mailers -q action_mailbox_routing -q scheduled_messages -c 10
+    command: bundle exec sidekiq -q medium -q mailers -q action_mailbox_routing -q scheduled_messages -q attachment_security -c 10
     restart: always
     extra_hosts: ## El motor de voz se alcanza en el nodo donde corre la app
       - "host.docker.internal:host-gateway"
